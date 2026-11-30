@@ -1,17 +1,17 @@
 {
   "username": "johna108",
-  "generated_at": "2026-11-29T15:31:04Z",
+  "generated_at": "2026-11-30T19:08:29Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total_contributions": 300,
-  "active_days": 121,
+  "total_contributions": 301,
+  "active_days": 122,
   "avg_per_active_day": 2.5,
   "current_streak": {
-    "length": 23,
+    "length": 24,
     "start": "2026-11-06",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 81,
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 27
+      "total": 28
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
